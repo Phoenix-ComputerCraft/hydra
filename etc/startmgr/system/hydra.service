@@ -1,0 +1,11 @@
+local process = require "system.process"
+
+unit.description = "Hydra Window Server"
+service.restart = "always"
+service.restartTime = 0
+install.wantedBy = "graphical"
+
+function start()
+    service.pid[1] = process.start("/usr/libexec/hydra")
+    return true
+end

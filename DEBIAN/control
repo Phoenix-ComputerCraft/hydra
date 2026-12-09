@@ -1,0 +1,9 @@
+Package: hydra
+Version: 0.0.1-1
+Section: desktop
+Priority: standard
+Architecture: phoenix
+Depends: libsystem
+Maintainer: JackMacWindows <jackmacwindowslinux@gmail.com>
+Description: window server for Phoenix
+ Implements a window server for Phoenix apps.
